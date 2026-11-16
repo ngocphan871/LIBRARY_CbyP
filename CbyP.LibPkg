@@ -132,23 +132,6 @@ GenerateClassCluster=0
 DocumentUniqueId=HKPKFTPI
 
 [Document6]
-DocumentPath=Inductors.PcbLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=SPSGLDBQ
-
-[Document7]
 DocumentPath=CONECTER.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -165,7 +148,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=LPZEMMSD
 
-[Document8]
+[Document7]
 DocumentPath=FERRITE BEADS.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -182,7 +165,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=WGWBEKED
 
-[Document9]
+[Document8]
 DocumentPath=CPU.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -199,7 +182,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=JSEFXTXV
 
-[Document10]
+[Document9]
 DocumentPath=CPU.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -215,6 +198,23 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=XMPNIVSK
+
+[Document10]
+DocumentPath=CONECTER.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=QCLLGMIL
 
 [Document11]
 DocumentPath=RES.SchLib
@@ -268,23 +268,6 @@ GenerateClassCluster=0
 DocumentUniqueId=SWTBARHD
 
 [Document14]
-DocumentPath=IC_AUDIO.SchLib
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=1
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=HAONCAUP
-
-[Document15]
 DocumentPath=SEMI.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -301,8 +284,8 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=ZUVQYLIS
 
-[Document16]
-DocumentPath=PMIC.SchLib
+[Document15]
+DocumentPath=IC_AUDIO.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -316,7 +299,24 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=MDENVRYN
+DocumentUniqueId=HAONCAUP
+
+[Document16]
+DocumentPath=Inductors.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=1
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=SPSGLDBQ
 
 [Document17]
 DocumentPath=CAP.SchLib
@@ -336,7 +336,7 @@ GenerateClassCluster=0
 DocumentUniqueId=HGDYETJD
 
 [Document18]
-DocumentPath=CONECTER.PcbLib
+DocumentPath=PMIC.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -350,7 +350,7 @@ ClassGenCCAutoRoomEnabled=1
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=QCLLGMIL
+DocumentUniqueId=MDENVRYN
 
 [Document19]
 DocumentPath=THU_VIEN_1.SchLib
@@ -478,7 +478,7 @@ OutputDefault20=0
 [OutputGroup2]
 Name=Simulator Outputs
 Description=
-TargetPrinter=BY-480
+TargetPrinter=HP LaserJet MFP M227-M231
 PrinterOptions=Record=PrinterOptions|Copies=1|Duplex=1|TrueTypeOptions=3|Collate=1|PrintJobKind=1|PrintWhat=1
 
 [OutputGroup3]
@@ -695,6 +695,11 @@ OutputName8=Report Single Pin Nets
 OutputDocumentPath8=
 OutputVariantName8=[No Variations]
 OutputDefault8=0
+OutputType9=BoasTools
+OutputName9=BoasTools Html BOM
+OutputDocumentPath9=
+OutputVariantName9=[No Variations]
+OutputDefault9=0
 
 [OutputGroup7]
 Name=Other Outputs
